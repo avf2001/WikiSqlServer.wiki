@@ -5,7 +5,7 @@ WHERE object_name = 'SQLServer:SQL Statistics'
 ORDER BY counter_name
 GO
 ```
-Важный параметры анализа производительности (согласно рекомендациям из книги ** Pro SQL Server On Linux**, Chapter 9, Using DMVs to Monitor Performance, p. 479):
+Важный параметры анализа производительности (согласно рекомендациям из книги **Pro SQL Server On Linux**, Chapter 9, Using DMVs to Monitor Performance, p. 479):
 | object_name | counter_name | description |
 |-------------|--------------|-------------|
 | SQLServer:SQL Statistics | Batch Requests/Sec | Rate of T-SQL batches executed on SQL Server |
